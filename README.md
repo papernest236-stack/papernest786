@@ -59,3 +59,4 @@ Do not assume that all shared hosting plans support Node.js or PostgreSQL. A VPS
 - Add product editing, stock tracking, order notifications, and backups as needed.
 - Test checkout, failed uploads, database restarts, admin sessions, and mobile layouts.
 - Do not treat a screenshot or UTR alone as proof of payment.
+Paper Nest deployment update.
